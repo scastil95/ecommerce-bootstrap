@@ -1,0 +1,12 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.card-whapper {
+    display: flex;
+}
+
+.card {
+    margin: 0.5em;
+}
