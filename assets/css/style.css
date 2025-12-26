@@ -3,10 +3,284 @@
     margin: 0;
 }
 
-.card-whapper {
-    display: flex;
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f7eded  ;
+}
+header {
+    background-color: white;
+}
+/* navbar */
+
+.navbar {
+    background-color: rgb(255, 0, 0);
 }
 
-.card {
-    margin: 0.5em;
+.navbar a {
+    color: white;
 }
+
+.navbar span {
+    color: white;
+}
+
+.nav-link:hover {
+    color: rgb(255, 213, 0);
+}
+
+.navbar .navbar-toggler {
+    color: rgb(255, 0, 0);
+}
+
+/* top bar - arriba del hero*/
+
+.top-bar {
+    background-color: rgb(133, 6, 6);
+    color: white;
+}
+
+.top-bar span {
+    font-size: small;
+}
+
+/* sección como-comprar */
+
+#beneficios-tienda {
+    background-color: rgb(240, 236, 236);
+    margin-top: 1em;
+}
+
+.beneficios-tienda_texto h6 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.beneficios-tienda_texto p {
+    font-size: smaller;
+}
+
+/* sección mas-vendidos */
+
+#mas-vendidos h2 {
+    padding: 20px;
+    border-radius: 2em;
+    background-color: rgb(255, 0, 0);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+#mas-vendidos p {
+
+    color: red;
+    font-weight: 700;
+    text-align: start;
+    font-size: 1.5em;
+
+}
+
+#mas-vendidos .card {
+    height: 100%;
+    box-shadow: 0px 5px 10px 1px rgba(0, 0, 0, 0.2);
+    border: none;
+}
+
+#mas-vendidos .card-img-top {
+    height: 220px;
+    object-fit: contain;
+}
+
+#mas-vendidos .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+#mas-vendidos .btn {
+    margin-top: auto;
+}
+
+/* sección lo-nuevo */
+
+#lo-nuevo h2 {
+
+    padding: 20px;
+    border-radius: 2em;
+    background-color: rgb(255, 0, 0);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+
+}
+
+#lo-nuevo p {
+
+    color: red;
+    font-weight: 700;
+    text-align: start;
+    font-size: 1.5em;
+
+}
+
+#lo-nuevo .card {
+    height: 100%;
+    box-shadow: 0px 5px 10px 1px rgba(0, 0, 0, 0.2);
+    border: none;
+}
+
+#lo-nuevo .card-img-top {
+    height: 220px;
+    object-fit: contain;
+}
+
+#lo-nuevo .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+#lo-nuevo .btn {
+    margin-top: auto;
+}
+
+/* sección confianza */
+
+#confianza {
+    background-color: red;
+    color: white;
+}
+
+#confianza .card-body {
+    background-color: red;
+    color: white;
+}
+
+#confianza .card {
+    border: none;
+}
+
+/* sección perros */
+
+#perros h2 {
+    padding: 20px;
+    border-radius: 2em;
+    background-color: rgb(255, 0, 0);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+#perros p {
+    color: red;
+    font-weight: 700;
+    text-align: start;
+    font-size: 1.5em;
+
+}
+
+#perros .card {
+    height: 100%;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+#perros .card img {
+    max-height: 200px;
+    width: 100%;
+    object-fit: contain;
+    padding: 12px;
+    background: #fafafa;
+}
+
+
+#perros .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    justify-content: center;
+}
+
+#perros .card-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+
+#perros .card-text {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+
+#perros .precio {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: red;
+    margin-bottom: 100;
+}
+
+/* sección gatos */
+
+#gatos h2 {
+    padding: 20px;
+    border-radius: 2em;
+    background-color: rgb(255, 0, 0);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+#gatos p {
+    color: red;
+    font-weight: 700;
+    text-align: start;
+    font-size: 1.5em;
+}
+
+#gatos .card {
+    height: 100%;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#gatos .card img {
+    max-height: 200px;
+    width: 100%;
+    object-fit: contain;
+    padding: 12px;
+    background: #fafafa;
+}
+
+#gatos .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    justify-content: center;
+}
+
+#gatos .card-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+#gatos .card-text {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+#gatos .precio {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: red;
+    margin-bottom: 100;
+}
+
+
+
+
